@@ -1,6 +1,6 @@
 # Qué se propone
 
-Esta iniciativa modifica doce artículos del estatuto aprobado en la fundación, en agosto de 2026 (versión 0).
+Esta iniciativa modifica trece artículos del estatuto aprobado en la fundación, en agosto de 2026 (versión 0).
 El punto de partida fue la devolución de una jurista que leyó el texto en francés.
 Al revisar sus observaciones una por una aparecieron otras correcciones necesarias, que se incluyen y se señalan como agregados.
 
@@ -127,6 +127,15 @@ Por eso se usa la definición, más de la mitad.
 **Después:** *Verificar las cuentas anuales de la Asociación.*
 
 **Justificación:** El informe a la Asamblea general ya está en el artículo 19.3, así que se elimina la repetición.
+
+## Artículo 21. Registro de Miembros
+
+**Antes:** *\[...\] ya sea el nombre y apellido, o bien la razón social, y el domicilio de cada miembro.*
+
+**Después:** *\[...\] ya sea el nombre y apellido, o bien la razón social, así como el domicilio y el correo electrónico de cada miembro.*
+
+**Justificación:** Es un agregado.
+El Comité envía por correo electrónico las propuestas de los referéndums (artículo 12.7), así que la lista de miembros tiene que incluir ese dato para que lleguen a todos.
 
 ## Artículo 22. Categorías de membresía
 

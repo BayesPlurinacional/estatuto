@@ -26,6 +26,7 @@ Se aplican en los cuatro idiomas.
 - **17.5:** se aclara que la mayoría absoluta es más de la mitad de los presentes.
 - **17.6:** se elimina el voto de desempate dentro del Comité.
 - **19.1:** se elimina el informe a la Asamblea general, que ya está en el 19.3.
+- **21:** la lista de miembros incluye el correo electrónico, además del domicilio.
 - **22:** el reglamento interno establece las categorías de membresía que no trata el estatuto.
 - **25.4:** el reglamento interno puede prever exenciones al pago de la cuota.
 - **26.1:** la renuncia se envía por correo postal o electrónico, al menos 6 meses antes del fin del año civil.

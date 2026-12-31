@@ -83,6 +83,18 @@ La admisión queda entonces en el Comité y la exclusión en la Asamblea general
 **Justificación:** El voto de quien preside la Asamblea desempata (artículo 13.14).
 Por eso el estatuto tiene que decir con claridad quién preside, sin remitir al reglamento interno.
 
+## Artículo 13.18. Votación por medios electrónicos
+
+**Antes:** *(No existía.)*
+
+**Después:** *Todas las decisiones de la Asamblea general pueden votarse también por correo electrónico u otro medio electrónico, con un plazo de al menos 21 días para votar. Los Miembros que votan se consideran presentes.*
+
+**Justificación:** Es un agregado.
+Los miembros viven en distintos países, y el estatuto solo preveía la votación a distancia para los referéndums (artículo 12) y para el Comité (artículo 17.2).
+El plazo es el de la convocatoria a una Asamblea extraordinaria (artículo 13.8).
+Como quienes votan se consideran presentes, valen el mismo quorum y la misma mayoría que en una reunión (artículos 13.11 y 13.13).
+El estatuto se sigue modificando únicamente por referéndum (artículo 11.2).
+
 ## Artículo 14.2. Trabajo voluntario del Comité
 
 **Antes:** *\[...\] trabajan de manera voluntaria, sin perjuicio del reembolso de sus gastos efectivos.*

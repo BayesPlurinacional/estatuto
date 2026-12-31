@@ -20,6 +20,7 @@ Se aplican en los cuatro idiomas.
   La admisión queda en el Comité, como dice el artículo 25.
 - **12.7, 13.3, 13.9, 13.11, 13.13 y 13.16:** "Miembros activos" pasa a ser "Miembros".
 - **13.5:** las reuniones las preside el presidente o, en su ausencia, otro miembro del Comité.
+- **13.18:** todas las decisiones de la Asamblea general pueden votarse también por correo electrónico u otro medio electrónico, con un plazo de al menos 21 días.
 - **14.2:** el trabajo del Comité es voluntario, salvo el reembolso de los gastos efectivos.
 - **14.6:** el presidente desempata en las decisiones de la Asamblea, no en las del Comité.
 - **14.7:** a la Asociación la compromete la firma de una sola persona, designada por votación del Comité, en lugar de la firma de dos miembros del Comité.

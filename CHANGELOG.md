@@ -22,6 +22,8 @@ Se aplican en los cuatro idiomas.
 - **13.5:** las reuniones las preside el presidente o, en su ausencia, otro miembro del Comité.
 - **14.2:** el trabajo del Comité es voluntario, salvo el reembolso de los gastos efectivos.
 - **14.6:** el presidente desempata en las decisiones de la Asamblea, no en las del Comité.
+- **14.7:** a la Asociación la compromete la firma de una sola persona, designada por votación del Comité, en lugar de la firma de dos miembros del Comité.
+  Puede no ser miembro del Comité, y la representa ante autoridades, bancos y otras instituciones del país designado.
 - **17.1:** el Comité se organiza por sí mismo, a excepción de la elección del presidente.
 - **17.5:** se aclara que la mayoría absoluta es más de la mitad de los presentes.
 - **17.6:** se elimina el voto de desempate dentro del Comité.

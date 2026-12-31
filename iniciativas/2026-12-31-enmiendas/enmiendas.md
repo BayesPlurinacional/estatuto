@@ -101,6 +101,17 @@ En francés, *sans préjudice du* pasa a ser *sous réserve du*.
 **Justificación:** El presidente preside la Asamblea y desempata allí, en concordancia con los artículos 13.5 y 13.14.
 Dentro del Comité no hace falta un voto de desempate, porque el artículo 17.5 exige la mayoría absoluta de los presentes: si hay empate, la propuesta no se aprueba.
 
+## Artículo 14.7. Firma y representación de la Asociación
+
+**Antes:** *La Asociación queda válidamente comprometida por la firma colectiva de dos miembros del Comité.*
+
+**Después:** *La Asociación queda válidamente comprometida por la firma individual de la persona que el Comité designe por votación, sea o no miembro del Comité. Esa persona representa a la Asociación ante las autoridades, los bancos y otras instituciones del país designado. El acta de la votación indica el país, los actos autorizados y la duración de la designación. El Comité puede designar a personas distintas para distintos países o asuntos, y revocar una designación en cualquier momento.*
+
+**Justificación:** Es un agregado.
+Trámites como abrir una cuenta bancaria pueden exigir que alguien se presente en persona, y los miembros de la Asociación viven en distintos países.
+Con este cambio alcanza con una sola persona en el lugar.
+El control sigue en el Comité, que la elige por votación, fija qué puede hacer y por cuánto tiempo, y puede revocarla.
+
 ## Artículo 17.1. Organización del Comité
 
 **Antes:** *El Comité se organiza por sí mismo.*
